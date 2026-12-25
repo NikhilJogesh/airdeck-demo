@@ -1,0 +1,6 @@
+:HL["/airdeck-demo/_next/static/media/83953edec0064284-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/airdeck-demo/_next/static/media/fc727f226c737876-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/airdeck-demo/_next/static/css/396b8df250b722eb.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"xxb84-PGVWsTai9yskUxj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
